@@ -1,0 +1,1785 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta name="description" content="Manual de Logos da V4 Company. Logos V4, Inimigos da Inércia, cultura, parceiros e embaixadores, selos, stack e patterns para baixar em SVG e PNG."/>
+<meta property="og:title" content="Manual de Logos | V4 Brand Guidelines"/>
+<meta property="og:description" content="Todas as logos da V4 Company em um só lugar, para baixar em SVG e PNG."/>
+<meta name="theme-color" content="#560303"/>
+<title>Manual de Logos | V4 Brand Guidelines</title>
+<link href="assets/v4-logo.svg" rel="icon" type="image/svg+xml"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+@font-face{font-family:'Morganite';font-weight:600;font-display:swap;src:url('assets/fonts/Morganite-SemiBold.woff2') format('woff2')}
+@font-face{font-family:'Morganite';font-weight:700;font-display:swap;src:url('assets/fonts/Morganite-Bold.woff2') format('woff2')}
+
+:root{
+  --black:#050505; --white:#FFFFFF; --red:#E50914; --yellow:#FFDD00;
+  --ink-2:rgba(5,5,5,.62); --line:rgba(5,5,5,.2); --tile-line:#DEDAD8;
+  --gutter:clamp(1.5rem, -0.556rem + 5.6716vw, 6.25rem);
+  --fs-ui:clamp(0.875rem, 0.875rem + ((1vw - 0.363rem) * 0.149), 16px);
+  --nav-h:77px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) - 1px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--black);font-family:'IBM Plex Sans',sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,figure{margin:0}
+img{display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+section:focus{outline:none}
+
+/* === NAV (mesma do V4 Brand Guidelines) === */
+.ds-nav{position:sticky;top:0;z-index:100;background:linear-gradient(135deg,#560303 0%,#7A0A02 40%,#FB2E0A 100%);border-bottom:1px solid transparent;padding:0 var(--gutter);overflow-x:auto;white-space:nowrap;scrollbar-width:none;transition:background .4s ease,border-color .4s ease}
+.ds-nav::-webkit-scrollbar{display:none}
+.ds-nav.is-scrolled{background:rgba(86,3,3,.65);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom-color:rgba(255,255,255,.08)}
+.ds-nav a{display:inline-block;padding:26px 28px;color:rgba(255,255,255,.85);font-size:var(--fs-ui);font-weight:500;line-height:1.5;text-transform:uppercase;text-decoration:none;letter-spacing:.05em;transition:color .3s ease,text-shadow .3s ease}
+.ds-nav a:first-child{margin-left:-28px}
+.ds-nav a:hover{color:#fff;text-shadow:0 0 16px rgba(251,46,10,.5)}
+.ds-nav a[aria-current="true"]{color:#fff;box-shadow:inset 0 -3px 0 #fff}
+.ds-nav a:focus-visible,.ds-nav__toggle:focus-visible{outline-color:#fff;outline-offset:-6px}
+.ds-nav__toggle{display:none;background:transparent;border:0;cursor:pointer;padding:16px 20px;color:#fff}
+.ds-nav__toggle svg{display:block;width:28px;height:28px}
+
+/* === HERO === */
+.lg-hero{position:relative;min-height:calc(100vh - var(--nav-h));min-height:calc(100svh - var(--nav-h));display:flex;align-items:flex-end;overflow:hidden;background:#7A0A02;color:#fff}
+.lg-hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.lg-hero__inner{position:relative;width:100%;padding:120px var(--gutter) clamp(3.5rem, 1.5rem + 5vw, 7rem)}
+.lg-hero__label{font-size:var(--fs-ui);font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:rgba(255,255,255,.8)}
+.lg-hero h1{font-size:clamp(2.7rem, 2.7rem + ((1vw - 0.363rem) * 5.359), 115px);font-weight:400;line-height:1;letter-spacing:-.03em;margin:24px 0 clamp(2rem, 1.2425rem + 2.0896vw, 3.75rem);text-wrap:balance}
+.lg-hero__ctas{display:flex;flex-wrap:wrap;gap:16px}
+.lg-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 32px;border-radius:9999px;border:2px solid transparent;font-size:var(--fs-ui);font-weight:600;text-transform:uppercase;letter-spacing:.02em;text-align:center;text-decoration:none;transition:background-color .3s ease,color .3s ease,border-color .3s ease}
+.lg-btn--yellow{background:var(--yellow);color:var(--black)}
+.lg-btn--yellow:hover{background:var(--red);color:#fff}
+.lg-btn--outline{color:#fff;border-color:rgba(255,255,255,.6)}
+.lg-btn--outline:hover{background:#fff;color:var(--black);border-color:#fff}
+.lg-hero :focus-visible,.lg-cat__head :focus-visible{outline-color:#fff}
+
+/* === ABERTURA DE CATEGORIA === */
+.lg-cat__head{min-height:clamp(300px,52vh,560px);display:flex;align-items:flex-end;background:linear-gradient(120deg,#560303 0%,#7A0A02 30%,#E50914 72%,#FB2E0A 100%);color:#fff;padding:clamp(72px,10vh,120px) var(--gutter) clamp(32px,5vh,64px)}
+.lg-cat__head-inner{width:100%;max-width:1720px;margin:0 auto;display:grid;gap:20px;align-items:end}
+.lg-cat__title{font-family:'Morganite',sans-serif;font-size:clamp(76px,12vw,216px);font-weight:700;text-transform:uppercase;line-height:.86;letter-spacing:0;overflow-wrap:anywhere}
+.lg-cat__intro{font-size:clamp(16px,1.2vw,20px);line-height:1.45;max-width:34ch;padding-bottom:.4em;text-wrap:pretty}
+@media (min-width:960px){.lg-cat__head-inner{grid-template-columns:1fr minmax(260px,340px);gap:48px}}
+
+/* === CONTEÚDO === */
+.lg-cat__body{max-width:calc(1720px + var(--gutter) * 2);margin:0 auto;padding:clamp(40px,5vh,64px) var(--gutter) clamp(80px,12vh,140px)}
+.lg-block + .lg-block{margin-top:clamp(72px,10vh,128px)}
+.lg-block__title{width:fit-content;font-size:clamp(28px,2.6vw,44px);font-weight:500;letter-spacing:-.015em;line-height:1.2;padding-bottom:.12em;margin-bottom:clamp(20px,3vh,36px);background:linear-gradient(to left,#FB2E0A 0%,#E50914 25%,#7A0A02 70%,#560303 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.lg-group{display:grid;gap:20px;padding:clamp(24px,3vh,36px) 0 clamp(36px,5vh,56px);border-top:1px solid var(--line)}
+.lg-group__name{font-size:clamp(18px,1.4vw,22px);font-weight:600;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+@media (min-width:960px){
+  .lg-group{grid-template-columns:minmax(180px,260px) minmax(0,1fr);gap:clamp(32px,4vw,72px)}
+  .lg-group__name{position:sticky;top:calc(var(--nav-h) + 28px);align-self:start}
+}
+.lg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:32px 20px;align-items:start}
+.lg-grid--patterns{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+
+/* === CARD DE LOGO === */
+.lg-card__tile{position:relative;aspect-ratio:25/14;border-radius:12px;background:#1F1C1C;overflow:hidden}
+.lg-card__tile--light{background:#fff;box-shadow:inset 0 0 0 1px var(--tile-line)}
+.lg-card__tile--tall{aspect-ratio:4/3}
+.lg-card__tile--square{aspect-ratio:1}
+.lg-card__tile img{position:absolute;left:11%;top:14%;width:78%;height:72%;object-fit:scale-down}
+.lg-card__tile--tall img{top:11%;height:78%}
+.lg-card__tile--square img{left:6%;top:6%;width:88%;height:88%;object-fit:contain}
+.lg-card figcaption{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding-top:12px}
+.lg-card__label{min-width:0;font-size:15px;line-height:1.35;overflow-wrap:break-word}
+.lg-card__label strong{display:block;font-weight:600}
+.lg-card__label span{color:var(--ink-2)}
+.lg-card__dl{display:flex;gap:6px;flex:none}
+.lg-dl{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 12px;border:1px solid var(--line);border-radius:9999px;background:transparent;color:var(--black);font:600 12px/1 'IBM Plex Sans',sans-serif;letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.lg-dl:hover{background:var(--red);border-color:var(--red);color:#fff}
+.lg-dl:active{background:#C20810;border-color:#C20810}
+.lg-dl[aria-busy="true"]{opacity:.5;pointer-events:none}
+@media (pointer:coarse){.lg-dl{min-height:44px;padding:0 16px}}
+
+/* === TOAST === */
+.lg-toast{position:fixed;left:50%;bottom:32px;z-index:200;max-width:calc(100vw - 48px);padding:14px 22px;border-radius:14px;background:var(--black);color:#fff;font-size:14px;font-weight:500;text-align:center;transform:translate(-50%,24px);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease}
+.lg-toast.is-visible{opacity:1;transform:translate(-50%,0)}
+
+/* === FOOTER === */
+.lg-footer{background:var(--black);color:#fff;padding:clamp(3.125rem, 1.7724rem + 3.7313vw, 6.25rem) var(--gutter)}
+.lg-footer__inner{max-width:1720px;margin:0 auto;display:grid;gap:40px}
+.lg-footer__logo{width:88px;height:auto}
+.lg-footer h2{font-size:clamp(1.119rem, 1.119rem + ((1vw - 0.363rem) * 0.753), 1.75rem);font-weight:700;line-height:1.2;margin-bottom:12px}
+.lg-footer a{display:inline-block;padding:6px 0;font-size:var(--fs-ui);font-weight:500;text-underline-offset:4px}
+.lg-footer__social{display:flex;flex-wrap:wrap;gap:8px 32px;align-content:start}
+.lg-footer__social a{text-transform:uppercase;text-decoration:none}
+.lg-footer a:hover{text-decoration:underline}
+.lg-footer__links{display:flex;flex-direction:column;align-items:flex-start}
+.lg-footer :focus-visible{outline-color:#fff}
+@media (min-width:782px){.lg-footer__inner{grid-template-columns:1fr 1fr 1fr}}
+
+/* === SCRAMBLE DE TÍTULOS (mesmo efeito do V4 Brand Guidelines) === */
+.bb-scramble-char{display:inline-block;white-space:pre;color:#FDFF87;opacity:.65}
+.bb-scramble-char--locked{color:inherit;opacity:1}
+
+/* === MOBILE === */
+@media (max-width:781px){
+  :root{--nav-h:61px}
+  .ds-nav{overflow:visible;white-space:normal;padding:0;text-align:center}
+  .ds-nav__toggle{display:inline-flex;vertical-align:top}
+  .ds-nav__links{display:none;position:absolute;left:0;right:0;top:100%;max-height:calc(100vh - var(--nav-h));overflow-y:auto;background:#560303;border-top:1px solid rgba(255,255,255,.08);text-align:left}
+  .ds-nav.is-open .ds-nav__links{display:block}
+  .ds-nav a,.ds-nav a:first-child{display:block;margin:0;padding:18px 24px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .ds-nav a[aria-current="true"]{box-shadow:inset 4px 0 0 #fff}
+  .lg-hero__ctas{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+
+<nav class="ds-nav" aria-label="Seções do Manual de Logos">
+  <button class="ds-nav__toggle" type="button" aria-expanded="false" aria-controls="ds-nav-links" aria-label="Abrir menu de seções"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 15.5v2h20v-2H2zm0-5v2h20v-2H2zm0-5v2h20v-2H2z"/></svg></button>
+  <div class="ds-nav__links" id="ds-nav-links">
+    <a href="#logos-v4">Logos V4</a>
+    <a href="#inimigos">Inimigos</a>
+    <a href="#cultura">Cultura</a>
+    <a href="#parceiros">Parceiros / Embaixadores</a>
+    <a href="#selos">Selos</a>
+    <a href="#stack">Stack</a>
+    <a href="#patterns">Patterns</a>
+  </div>
+</nav>
+
+<main>
+<section class="lg-hero" id="topo" tabindex="-1" aria-labelledby="topo-t">
+  <img class="lg-hero__img" src="assets/hero-logo.webp" alt="" width="1390" height="817" fetchpriority="high"/>
+  <div class="lg-hero__inner">
+    <p class="lg-hero__label">V4 Brand Guidelines</p>
+    <h1 class="bb-scramble" id="topo-t">Manual de Logos</h1>
+    <div class="lg-hero__ctas">
+      <a class="lg-btn lg-btn--yellow" href="#logos-v4">Ver as logos</a>
+      <a class="lg-btn lg-btn--outline" href="../BrandBook%20V4/index.html">Voltar ao Brand Guidelines</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- LOGOS V4 -->
+<!-- ============================================================ -->
+<section id="logos-v4" class="lg-cat" tabindex="-1" aria-labelledby="logos-v4-t">
+<header class="lg-cat__head"><div class="lg-cat__head-inner">
+  <h2 class="lg-cat__title bb-scramble" id="logos-v4-t">Logos V4</h2>
+  <p class="lg-cat__intro">V4 Company, holding, produtos, programas e submarcas.</p>
+</div></header>
+<div class="lg-cat__body">
+<div class="lg-block">
+<h3 class="lg-block__title">V4 Company</h3>
+<div class="lg-group">
+<h4 class="lg-group__name">V4 · Símbolo</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-simbolo-simbolo-vermelho.svg" alt="V4 · Símbolo — Símbolo — Vermelho" width="126" height="128" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-simbolo-simbolo-vermelho.svg" download="v4-simbolo-simbolo-vermelho.svg" aria-label="Baixar SVG: V4 · Símbolo — Símbolo — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 · Símbolo — Símbolo — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/v4-simbolo-simbolo-branco.svg" alt="V4 · Símbolo — Símbolo — Branco" width="147" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-simbolo-simbolo-branco.svg" download="v4-simbolo-simbolo-branco.svg" aria-label="Baixar SVG: V4 · Símbolo — Símbolo — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 · Símbolo — Símbolo — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-simbolo-simbolo-preto.svg" alt="V4 · Símbolo — Símbolo — Preto" width="147" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-simbolo-simbolo-preto.svg" download="v4-simbolo-simbolo-preto.svg" aria-label="Baixar SVG: V4 · Símbolo — Símbolo — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 · Símbolo — Símbolo — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">V4 Company</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-company-horizontal-vermelho.svg" alt="V4 Company — Horizontal — Vermelho" width="315" height="83" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-company-horizontal-vermelho.svg" download="v4-company-horizontal-vermelho.svg" aria-label="Baixar SVG: V4 Company — Horizontal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Company — Horizontal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/v4-company-horizontal-branco.svg" alt="V4 Company — Horizontal — Branco" width="315" height="82" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-company-horizontal-branco.svg" download="v4-company-horizontal-branco.svg" aria-label="Baixar SVG: V4 Company — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Company — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-company-horizontal-preto.svg" alt="V4 Company — Horizontal — Preto" width="315" height="82" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-company-horizontal-preto.svg" download="v4-company-horizontal-preto.svg" aria-label="Baixar SVG: V4 Company — Horizontal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Company — Horizontal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Nosso negócio é vender o seu</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/nosso-negocio-e-vender-o-seu-com-slogan-vermelho.svg" alt="Nosso negócio é vender o seu — Com slogan — Vermelho" width="283" height="62" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com slogan</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/nosso-negocio-e-vender-o-seu-com-slogan-vermelho.svg" download="nosso-negocio-e-vender-o-seu-com-slogan-vermelho.svg" aria-label="Baixar SVG: Nosso negócio é vender o seu — Com slogan — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Nosso negócio é vender o seu — Com slogan — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/nosso-negocio-e-vender-o-seu-com-slogan-branco.svg" alt="Nosso negócio é vender o seu — Com slogan — Branco" width="315" height="73" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com slogan</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/nosso-negocio-e-vender-o-seu-com-slogan-branco.svg" download="nosso-negocio-e-vender-o-seu-com-slogan-branco.svg" aria-label="Baixar SVG: Nosso negócio é vender o seu — Com slogan — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Nosso negócio é vender o seu — Com slogan — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/nosso-negocio-e-vender-o-seu-com-slogan-preto.svg" alt="Nosso negócio é vender o seu — Com slogan — Preto" width="315" height="73" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com slogan</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/nosso-negocio-e-vender-o-seu-com-slogan-preto.svg" download="nosso-negocio-e-vender-o-seu-com-slogan-preto.svg" aria-label="Baixar SVG: Nosso negócio é vender o seu — Com slogan — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Nosso negócio é vender o seu — Com slogan — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/nosso-negocio-e-vender-o-seu-com-slogan-e-internet-marketing-vermelho.svg" alt="Nosso negócio é vender o seu — Com slogan e “Internet Marketing” — Vermelho" width="315" height="87" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com slogan e “Internet Marketing”</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/nosso-negocio-e-vender-o-seu-com-slogan-e-internet-marketing-vermelho.svg" download="nosso-negocio-e-vender-o-seu-com-slogan-e-internet-marketing-vermelho.svg" aria-label="Baixar SVG: Nosso negócio é vender o seu — Com slogan e “Internet Marketing” — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Nosso negócio é vender o seu — Com slogan e “Internet Marketing” — Vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">V4 Food</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-food-horizontal-vermelho.svg" alt="V4 Food — Horizontal — Vermelho" width="315" height="98" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-food-horizontal-vermelho.svg" download="v4-food-horizontal-vermelho.svg" aria-label="Baixar SVG: V4 Food — Horizontal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Food — Horizontal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/v4-food-horizontal-branco.svg" alt="V4 Food — Horizontal — Branco" width="315" height="99" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-food-horizontal-branco.svg" download="v4-food-horizontal-branco.svg" aria-label="Baixar SVG: V4 Food — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Food — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-food-horizontal-preto.svg" alt="V4 Food — Horizontal — Preto" width="315" height="99" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-food-horizontal-preto.svg" download="v4-food-horizontal-preto.svg" aria-label="Baixar SVG: V4 Food — Horizontal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Food — Horizontal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">V4 Jurídico &amp; Compliance</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-juridico-e-compliance-horizontal-vermelho.svg" alt="V4 Jurídico &amp; Compliance — Horizontal — Vermelho" width="314" height="65" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-juridico-e-compliance-horizontal-vermelho.svg" download="v4-juridico-e-compliance-horizontal-vermelho.svg" aria-label="Baixar SVG: V4 Jurídico &amp; Compliance — Horizontal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Jurídico &amp; Compliance — Horizontal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/v4-juridico-e-compliance-horizontal-branco.svg" alt="V4 Jurídico &amp; Compliance — Horizontal — Branco" width="314" height="65" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-juridico-e-compliance-horizontal-branco.svg" download="v4-juridico-e-compliance-horizontal-branco.svg" aria-label="Baixar SVG: V4 Jurídico &amp; Compliance — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Jurídico &amp; Compliance — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">V4 Nexus</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-nexus-horizontal-vermelho.svg" alt="V4 Nexus — Horizontal — Vermelho" width="315" height="68" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-nexus-horizontal-vermelho.svg" download="v4-nexus-horizontal-vermelho.svg" aria-label="Baixar SVG: V4 Nexus — Horizontal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Nexus — Horizontal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/v4-nexus-horizontal-branco.svg" alt="V4 Nexus — Horizontal — Branco" width="315" height="68" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-nexus-horizontal-branco.svg" download="v4-nexus-horizontal-branco.svg" aria-label="Baixar SVG: V4 Nexus — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Nexus — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">V4 Artlab</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-artlab-horizontal-vermelho.svg" alt="V4 Artlab — Horizontal — Vermelho" width="311" height="70" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-artlab-horizontal-vermelho.svg" download="v4-artlab-horizontal-vermelho.svg" aria-label="Baixar SVG: V4 Artlab — Horizontal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Artlab — Horizontal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/v4-artlab-horizontal-branco.svg" alt="V4 Artlab — Horizontal — Branco" width="311" height="70" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-artlab-horizontal-branco.svg" download="v4-artlab-horizontal-branco.svg" aria-label="Baixar SVG: V4 Artlab — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Artlab — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">V4 Cortex</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4-cortex-horizontal-vermelho.svg" alt="V4 Cortex — Horizontal — Vermelho" width="315" height="60" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-cortex-horizontal-vermelho.svg" download="v4-cortex-horizontal-vermelho.svg" aria-label="Baixar SVG: V4 Cortex — Horizontal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Cortex — Horizontal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/v4-cortex-horizontal-branco.svg" alt="V4 Cortex — Horizontal — Branco" width="315" height="60" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4-cortex-horizontal-branco.svg" download="v4-cortex-horizontal-branco.svg" aria-label="Baixar SVG: V4 Cortex — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4 Cortex — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">V4MOS.AI</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/v4mos-ai-horizontal-vermelho-e-preto.svg" alt="V4MOS.AI — Horizontal — Vermelho e preto" width="311" height="59" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Vermelho e preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4mos-ai-horizontal-vermelho-e-preto.svg" download="v4mos-ai-horizontal-vermelho-e-preto.svg" aria-label="Baixar SVG: V4MOS.AI — Horizontal — Vermelho e preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4MOS.AI — Horizontal — Vermelho e preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/v4mos-ai-horizontal-branco.svg" alt="V4MOS.AI — Horizontal — Branco" width="311" height="59" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/v4mos-ai-horizontal-branco.svg" download="v4mos-ai-horizontal-branco.svg" aria-label="Baixar SVG: V4MOS.AI — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: V4MOS.AI — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="lg-block">
+<h3 class="lg-block__title">Holding</h3>
+<div class="lg-group">
+<h4 class="lg-group__name">Mkt.lab</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/mkt-lab-simbolo-colorido.svg" alt="Mkt.lab — Símbolo — Colorido" width="147" height="123" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/mkt-lab-simbolo-colorido.svg" download="mkt-lab-simbolo-colorido.svg" aria-label="Baixar SVG: Mkt.lab — Símbolo — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mkt.lab — Símbolo — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/mkt-lab-vertical-colorido.svg" alt="Mkt.lab — Vertical — Colorido" width="118" height="139" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vertical</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/mkt-lab-vertical-colorido.svg" download="mkt-lab-vertical-colorido.svg" aria-label="Baixar SVG: Mkt.lab — Vertical — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mkt.lab — Vertical — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/mkt-lab-vertical-branco.svg" alt="Mkt.lab — Vertical — Branco" width="126" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vertical</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/mkt-lab-vertical-branco.svg" download="mkt-lab-vertical-branco.svg" aria-label="Baixar SVG: Mkt.lab — Vertical — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mkt.lab — Vertical — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/mkt-lab-horizontal-colorido.svg" alt="Mkt.lab — Horizontal — Colorido" width="315" height="73" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/mkt-lab-horizontal-colorido.svg" download="mkt-lab-horizontal-colorido.svg" aria-label="Baixar SVG: Mkt.lab — Horizontal — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mkt.lab — Horizontal — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/mkt-lab-horizontal-branco.svg" alt="Mkt.lab — Horizontal — Branco" width="315" height="73" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/mkt-lab-horizontal-branco.svg" download="mkt-lab-horizontal-branco.svg" aria-label="Baixar SVG: Mkt.lab — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mkt.lab — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/mkt-lab-so-o-nome-colorido.svg" alt="Mkt.lab — Só o nome — Colorido" width="315" height="72" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Só o nome</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/mkt-lab-so-o-nome-colorido.svg" download="mkt-lab-so-o-nome-colorido.svg" aria-label="Baixar SVG: Mkt.lab — Só o nome — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mkt.lab — Só o nome — Colorido">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Staage</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/staage-simbolo-colorido.svg" alt="Staage — Símbolo — Colorido" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/staage-simbolo-colorido.svg" download="staage-simbolo-colorido.svg" aria-label="Baixar SVG: Staage — Símbolo — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Staage — Símbolo — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/staage-simbolo-branco.svg" alt="Staage — Símbolo — Branco" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/staage-simbolo-branco.svg" download="staage-simbolo-branco.svg" aria-label="Baixar SVG: Staage — Símbolo — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Staage — Símbolo — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/staage-simbolo-preto.svg" alt="Staage — Símbolo — Preto" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/staage-simbolo-preto.svg" download="staage-simbolo-preto.svg" aria-label="Baixar SVG: Staage — Símbolo — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Staage — Símbolo — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/staage-horizontal-colorido.svg" alt="Staage — Horizontal — Colorido" width="315" height="65" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/staage-horizontal-colorido.svg" download="staage-horizontal-colorido.svg" aria-label="Baixar SVG: Staage — Horizontal — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Staage — Horizontal — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/staage-horizontal-branco.svg" alt="Staage — Horizontal — Branco" width="315" height="65" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/staage-horizontal-branco.svg" download="staage-horizontal-branco.svg" aria-label="Baixar SVG: Staage — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Staage — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/staage-horizontal-preto.svg" alt="Staage — Horizontal — Preto" width="315" height="65" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/staage-horizontal-preto.svg" download="staage-horizontal-preto.svg" aria-label="Baixar SVG: Staage — Horizontal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Staage — Horizontal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="lg-block">
+<h3 class="lg-block__title">Produtos e programas</h3>
+<div class="lg-group">
+<h4 class="lg-group__name">Advisory Meeting</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/advisory-meeting-principal-branco.svg" alt="Advisory Meeting — Principal — Branco" width="220" height="134" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/advisory-meeting-principal-branco.svg" download="advisory-meeting-principal-branco.svg" aria-label="Baixar SVG: Advisory Meeting — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Advisory Meeting — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/advisory-meeting-principal-preto.svg" alt="Advisory Meeting — Principal — Preto" width="247" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/advisory-meeting-principal-preto.svg" download="advisory-meeting-principal-preto.svg" aria-label="Baixar SVG: Advisory Meeting — Principal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Advisory Meeting — Principal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Assessor de Marketing</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/assessor-de-marketing-principal-vermelho.svg" alt="Assessor de Marketing — Principal — Vermelho" width="315" height="81" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/assessor-de-marketing-principal-vermelho.svg" download="assessor-de-marketing-principal-vermelho.svg" aria-label="Baixar SVG: Assessor de Marketing — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Assessor de Marketing — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/assessor-de-marketing-principal-branco.svg" alt="Assessor de Marketing — Principal — Branco" width="315" height="81" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/assessor-de-marketing-principal-branco.svg" download="assessor-de-marketing-principal-branco.svg" aria-label="Baixar SVG: Assessor de Marketing — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Assessor de Marketing — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/assessor-de-marketing-principal-preto.svg" alt="Assessor de Marketing — Principal — Preto" width="315" height="81" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/assessor-de-marketing-principal-preto.svg" download="assessor-de-marketing-principal-preto.svg" aria-label="Baixar SVG: Assessor de Marketing — Principal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Assessor de Marketing — Principal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Cientista do Marketing Digital</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/cientista-do-marketing-digital-principal-colorido.svg" alt="Cientista do Marketing Digital — Principal — Colorido" width="315" height="137" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/cientista-do-marketing-digital-principal-colorido.svg" download="cientista-do-marketing-digital-principal-colorido.svg" aria-label="Baixar SVG: Cientista do Marketing Digital — Principal — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Cientista do Marketing Digital — Principal — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/cientista-do-marketing-digital-principal-branco.svg" alt="Cientista do Marketing Digital — Principal — Branco" width="315" height="137" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/cientista-do-marketing-digital-principal-branco.svg" download="cientista-do-marketing-digital-principal-branco.svg" aria-label="Baixar SVG: Cientista do Marketing Digital — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Cientista do Marketing Digital — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/cientista-do-marketing-digital-principal-preto.svg" alt="Cientista do Marketing Digital — Principal — Preto" width="315" height="137" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/cientista-do-marketing-digital-principal-preto.svg" download="cientista-do-marketing-digital-principal-preto.svg" aria-label="Baixar SVG: Cientista do Marketing Digital — Principal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Cientista do Marketing Digital — Principal — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/cientista-do-marketing-digital-atomo-colorido.svg" alt="Cientista do Marketing Digital — Átomo — Colorido" width="169" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Átomo</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/cientista-do-marketing-digital-atomo-colorido.svg" download="cientista-do-marketing-digital-atomo-colorido.svg" aria-label="Baixar SVG: Cientista do Marketing Digital — Átomo — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Cientista do Marketing Digital — Átomo — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/cientista-do-marketing-digital-atomo-branco.svg" alt="Cientista do Marketing Digital — Átomo — Branco" width="169" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Átomo</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/cientista-do-marketing-digital-atomo-branco.svg" download="cientista-do-marketing-digital-atomo-branco.svg" aria-label="Baixar SVG: Cientista do Marketing Digital — Átomo — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Cientista do Marketing Digital — Átomo — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/cientista-do-marketing-digital-atomo-preto.svg" alt="Cientista do Marketing Digital — Átomo — Preto" width="169" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Átomo</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/cientista-do-marketing-digital-atomo-preto.svg" download="cientista-do-marketing-digital-atomo-preto.svg" aria-label="Baixar SVG: Cientista do Marketing Digital — Átomo — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Cientista do Marketing Digital — Átomo — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/cientista-do-marketing-digital-atomo-em-imagem-rosa-e-branco.svg" alt="Cientista do Marketing Digital — Átomo em imagem — Rosa e branco" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Átomo em imagem</strong><span>Rosa e branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/cientista-do-marketing-digital-atomo-em-imagem-rosa-e-branco.svg" download="cientista-do-marketing-digital-atomo-em-imagem-rosa-e-branco.svg" aria-label="Baixar SVG: Cientista do Marketing Digital — Átomo em imagem — Rosa e branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Cientista do Marketing Digital — Átomo em imagem — Rosa e branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Estruturação Estratégica</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/estruturacao-estrategica-com-simbolo-v4-colorido.svg" alt="Estruturação Estratégica — Com símbolo V4 — Colorido" width="303" height="47" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com símbolo V4</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/estruturacao-estrategica-com-simbolo-v4-colorido.svg" download="estruturacao-estrategica-com-simbolo-v4-colorido.svg" aria-label="Baixar SVG: Estruturação Estratégica — Com símbolo V4 — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estruturação Estratégica — Com símbolo V4 — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/estruturacao-estrategica-com-simbolo-v4-branco.svg" alt="Estruturação Estratégica — Com símbolo V4 — Branco" width="303" height="47" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com símbolo V4</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/estruturacao-estrategica-com-simbolo-v4-branco.svg" download="estruturacao-estrategica-com-simbolo-v4-branco.svg" aria-label="Baixar SVG: Estruturação Estratégica — Com símbolo V4 — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estruturação Estratégica — Com símbolo V4 — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/estruturacao-estrategica-so-o-nome-colorido.svg" alt="Estruturação Estratégica — Só o nome — Colorido" width="315" height="61" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Só o nome</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/estruturacao-estrategica-so-o-nome-colorido.svg" download="estruturacao-estrategica-so-o-nome-colorido.svg" aria-label="Baixar SVG: Estruturação Estratégica — Só o nome — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estruturação Estratégica — Só o nome — Colorido">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Leadership Training</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/leadership-training-principal-vermelho.svg" alt="Leadership Training — Principal — Vermelho" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/leadership-training-principal-vermelho.svg" download="leadership-training-principal-vermelho.svg" aria-label="Baixar SVG: Leadership Training — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Leadership Training — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/leadership-training-principal-branco-e-vermelho.svg" alt="Leadership Training — Principal — Branco e vermelho" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco e vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/leadership-training-principal-branco-e-vermelho.svg" download="leadership-training-principal-branco-e-vermelho.svg" aria-label="Baixar SVG: Leadership Training — Principal — Branco e vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Leadership Training — Principal — Branco e vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Plano de ROI</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/plano-de-roi-principal-vermelho.svg" alt="Plano de ROI — Principal — Vermelho" width="315" height="107" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/plano-de-roi-principal-vermelho.svg" download="plano-de-roi-principal-vermelho.svg" aria-label="Baixar SVG: Plano de ROI — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Plano de ROI — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/plano-de-roi-principal-branco.svg" alt="Plano de ROI — Principal — Branco" width="315" height="107" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/plano-de-roi-principal-branco.svg" download="plano-de-roi-principal-branco.svg" aria-label="Baixar SVG: Plano de ROI — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Plano de ROI — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/plano-de-roi-principal-preto.svg" alt="Plano de ROI — Principal — Preto" width="315" height="107" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/plano-de-roi-principal-preto.svg" download="plano-de-roi-principal-preto.svg" aria-label="Baixar SVG: Plano de ROI — Principal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Plano de ROI — Principal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Presença Digital</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/presenca-digital-principal-branco.svg" alt="Presença Digital — Principal — Branco" width="315" height="82" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/presenca-digital-principal-branco.svg" download="presenca-digital-principal-branco.svg" aria-label="Baixar SVG: Presença Digital — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Presença Digital — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/presenca-digital-principal-preto.svg" alt="Presença Digital — Principal — Preto" width="315" height="82" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/presenca-digital-principal-preto.svg" download="presenca-digital-principal-preto.svg" aria-label="Baixar SVG: Presença Digital — Principal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Presença Digital — Principal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Programa Apollo</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/programa-apollo-com-foguete-colorido.svg" alt="Programa Apollo — Com foguete — Colorido" width="293" height="100" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com foguete</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/programa-apollo-com-foguete-colorido.svg" download="programa-apollo-com-foguete-colorido.svg" aria-label="Baixar SVG: Programa Apollo — Com foguete — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Programa Apollo — Com foguete — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/programa-apollo-principal-branco.svg" alt="Programa Apollo — Principal — Branco" width="315" height="103" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/programa-apollo-principal-branco.svg" download="programa-apollo-principal-branco.svg" aria-label="Baixar SVG: Programa Apollo — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Programa Apollo — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">ROI Hunters</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/roi-hunters-principal-colorido.svg" alt="ROI Hunters — Principal — Colorido" width="214" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/roi-hunters-principal-colorido.svg" download="roi-hunters-principal-colorido.svg" aria-label="Baixar SVG: ROI Hunters — Principal — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: ROI Hunters — Principal — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/roi-hunters-principal-branco.svg" alt="ROI Hunters — Principal — Branco" width="214" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/roi-hunters-principal-branco.svg" download="roi-hunters-principal-branco.svg" aria-label="Baixar SVG: ROI Hunters — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: ROI Hunters — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="lg-block">
+<h3 class="lg-block__title">Submarcas</h3>
+<div class="lg-group">
+<h4 class="lg-group__name">Alavanca</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/alavanca-simbolo-vermelho.svg" alt="Alavanca — Símbolo — Vermelho" width="176" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-simbolo-vermelho.svg" download="alavanca-simbolo-vermelho.svg" aria-label="Baixar SVG: Alavanca — Símbolo — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Símbolo — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/alavanca-simbolo-branco.svg" alt="Alavanca — Símbolo — Branco" width="176" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-simbolo-branco.svg" download="alavanca-simbolo-branco.svg" aria-label="Baixar SVG: Alavanca — Símbolo — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Símbolo — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/alavanca-simbolo-preto.svg" alt="Alavanca — Símbolo — Preto" width="176" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-simbolo-preto.svg" download="alavanca-simbolo-preto.svg" aria-label="Baixar SVG: Alavanca — Símbolo — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Símbolo — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/alavanca-horizontal-colorido.svg" alt="Alavanca — Horizontal — Colorido" width="315" height="51" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-horizontal-colorido.svg" download="alavanca-horizontal-colorido.svg" aria-label="Baixar SVG: Alavanca — Horizontal — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Horizontal — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/alavanca-horizontal-branco.svg" alt="Alavanca — Horizontal — Branco" width="315" height="51" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-horizontal-branco.svg" download="alavanca-horizontal-branco.svg" aria-label="Baixar SVG: Alavanca — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/alavanca-horizontal-preto.svg" alt="Alavanca — Horizontal — Preto" width="315" height="51" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-horizontal-preto.svg" download="alavanca-horizontal-preto.svg" aria-label="Baixar SVG: Alavanca — Horizontal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Horizontal — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/alavanca-vertical-colorido.svg" alt="Alavanca — Vertical — Colorido" width="315" height="119" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vertical</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-vertical-colorido.svg" download="alavanca-vertical-colorido.svg" aria-label="Baixar SVG: Alavanca — Vertical — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Vertical — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/alavanca-vertical-vermelho-e-preto.svg" alt="Alavanca — Vertical — Vermelho e preto" width="315" height="103" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vertical</strong><span>Vermelho e preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-vertical-vermelho-e-preto.svg" download="alavanca-vertical-vermelho-e-preto.svg" aria-label="Baixar SVG: Alavanca — Vertical — Vermelho e preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Vertical — Vermelho e preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/alavanca-vertical-branco.svg" alt="Alavanca — Vertical — Branco" width="315" height="119" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vertical</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-vertical-branco.svg" download="alavanca-vertical-branco.svg" aria-label="Baixar SVG: Alavanca — Vertical — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Vertical — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/v4/alavanca-vertical-preto.svg" alt="Alavanca — Vertical — Preto" width="315" height="119" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vertical</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/alavanca-vertical-preto.svg" download="alavanca-vertical-preto.svg" aria-label="Baixar SVG: Alavanca — Vertical — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Alavanca — Vertical — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Empresa que Vende</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/v4/empresa-que-vende-horizontal-colorido.svg" alt="Empresa que Vende — Horizontal — Colorido" width="314" height="85" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/v4/empresa-que-vende-horizontal-colorido.svg" download="empresa-que-vende-horizontal-colorido.svg" aria-label="Baixar SVG: Empresa que Vende — Horizontal — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Empresa que Vende — Horizontal — Colorido">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================ -->
+<!-- INIMIGOS -->
+<!-- ============================================================ -->
+<section id="inimigos" class="lg-cat" tabindex="-1" aria-labelledby="inimigos-t">
+<header class="lg-cat__head"><div class="lg-cat__head-inner">
+  <h2 class="lg-cat__title bb-scramble" id="inimigos-t">Inimigos</h2>
+  <p class="lg-cat__intro">Logo, Deviants, estampas tipográficas, selos, mascote e etiquetas.</p>
+</div></header>
+<div class="lg-cat__body">
+<div class="lg-block">
+<div class="lg-group">
+<h3 class="lg-group__name">Logo</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/logo-principal-vermelho.svg" alt="Logo — Principal — Vermelho" width="308" height="97" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/logo-principal-vermelho.svg" download="logo-principal-vermelho.svg" aria-label="Baixar SVG: Logo — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Logo — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/logo-principal-branco.svg" alt="Logo — Principal — Branco" width="308" height="97" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/logo-principal-branco.svg" download="logo-principal-branco.svg" aria-label="Baixar SVG: Logo — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Logo — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/logo-horizontal-vermelho.svg" alt="Logo — Horizontal — Vermelho" width="310" height="64" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/logo-horizontal-vermelho.svg" download="logo-horizontal-vermelho.svg" aria-label="Baixar SVG: Logo — Horizontal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Logo — Horizontal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/logo-horizontal-branco.svg" alt="Logo — Horizontal — Branco" width="310" height="64" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/logo-horizontal-branco.svg" download="logo-horizontal-branco.svg" aria-label="Baixar SVG: Logo — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Logo — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/logo-simbolo-vermelho.svg" alt="Logo — Símbolo — Vermelho" width="94" height="145" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/logo-simbolo-vermelho.svg" download="logo-simbolo-vermelho.svg" aria-label="Baixar SVG: Logo — Símbolo — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Logo — Símbolo — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/logo-simbolo-branco.svg" alt="Logo — Símbolo — Branco" width="94" height="145" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Símbolo</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/logo-simbolo-branco.svg" download="logo-simbolo-branco.svg" aria-label="Baixar SVG: Logo — Símbolo — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Logo — Símbolo — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Deviants</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/deviants-principal-vermelho.svg" alt="Deviants — Principal — Vermelho" width="315" height="115" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/deviants-principal-vermelho.svg" download="deviants-principal-vermelho.svg" aria-label="Baixar SVG: Deviants — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Deviants — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/deviants-com-v4-branco.svg" alt="Deviants — Com V4 — Branco" width="285" height="104" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com V4</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/deviants-com-v4-branco.svg" download="deviants-com-v4-branco.svg" aria-label="Baixar SVG: Deviants — Com V4 — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Deviants — Com V4 — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Estampas tipográficas</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/estampas-tipograficas-pife-protocol.svg" alt="Estampas tipográficas — PIFE Protocol" width="315" height="132" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>PIFE Protocol</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/estampas-tipograficas-pife-protocol.svg" download="estampas-tipograficas-pife-protocol.svg" aria-label="Baixar SVG: Estampas tipográficas — PIFE Protocol">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estampas tipográficas — PIFE Protocol">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/estampas-tipograficas-coordenadas-v4.svg" alt="Estampas tipográficas — Coordenadas V4" width="315" height="103" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Coordenadas V4</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/estampas-tipograficas-coordenadas-v4.svg" download="estampas-tipograficas-coordenadas-v4.svg" aria-label="Baixar SVG: Estampas tipográficas — Coordenadas V4">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estampas tipográficas — Coordenadas V4">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/estampas-tipograficas-coordenadas-est-2012.svg" alt="Estampas tipográficas — Coordenadas Est. 2012" width="303" height="76" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Coordenadas Est. 2012</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/estampas-tipograficas-coordenadas-est-2012.svg" download="estampas-tipograficas-coordenadas-est-2012.svg" aria-label="Baixar SVG: Estampas tipográficas — Coordenadas Est. 2012">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estampas tipográficas — Coordenadas Est. 2012">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/estampas-tipograficas-bhag.svg" alt="Estampas tipográficas — BHAG" width="307" height="99" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>BHAG</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/estampas-tipograficas-bhag.svg" download="estampas-tipograficas-bhag.svg" aria-label="Baixar SVG: Estampas tipográficas — BHAG">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estampas tipográficas — BHAG">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/estampas-tipograficas-built-for-scale.svg" alt="Estampas tipográficas — Built for Scale" width="257" height="49" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Built for Scale</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/estampas-tipograficas-built-for-scale.svg" download="estampas-tipograficas-built-for-scale.svg" aria-label="Baixar SVG: Estampas tipográficas — Built for Scale">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estampas tipográficas — Built for Scale">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/estampas-tipograficas-v4-culture-as-a-system.svg" alt="Estampas tipográficas — V4 Culture as a System" width="104" height="141" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>V4 Culture as a System</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/estampas-tipograficas-v4-culture-as-a-system.svg" download="estampas-tipograficas-v4-culture-as-a-system.svg" aria-label="Baixar SVG: Estampas tipográficas — V4 Culture as a System">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Estampas tipográficas — V4 Culture as a System">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Ownership</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/ownership-principal-vermelho.svg" alt="Ownership — Principal — Vermelho" width="315" height="53" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/ownership-principal-vermelho.svg" download="ownership-principal-vermelho.svg" aria-label="Baixar SVG: Ownership — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ownership — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/ownership-principal-branco.svg" alt="Ownership — Principal — Branco" width="315" height="53" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/ownership-principal-branco.svg" download="ownership-principal-branco.svg" aria-label="Baixar SVG: Ownership — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ownership — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Sócio</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/socio-texto-vermelho.svg" alt="Sócio — Texto — Vermelho" width="315" height="71" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Texto</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/socio-texto-vermelho.svg" download="socio-texto-vermelho.svg" aria-label="Baixar SVG: Sócio — Texto — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Sócio — Texto — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/socio-contorno.svg" alt="Sócio — Contorno" width="315" height="95" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Contorno</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/socio-contorno.svg" download="socio-contorno.svg" aria-label="Baixar SVG: Sócio — Contorno">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Sócio — Contorno">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/socio-preenchido-fundo-vermelho.svg" alt="Sócio — Preenchido — Fundo vermelho" width="315" height="95" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Preenchido</strong><span>Fundo vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/socio-preenchido-fundo-vermelho.svg" download="socio-preenchido-fundo-vermelho.svg" aria-label="Baixar SVG: Sócio — Preenchido — Fundo vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Sócio — Preenchido — Fundo vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Partnership</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/partnership-texto-vermelho.svg" alt="Partnership — Texto — Vermelho" width="315" height="49" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Texto</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/partnership-texto-vermelho.svg" download="partnership-texto-vermelho.svg" aria-label="Baixar SVG: Partnership — Texto — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Partnership — Texto — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/partnership-contorno.svg" alt="Partnership — Contorno" width="315" height="68" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Contorno</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/partnership-contorno.svg" download="partnership-contorno.svg" aria-label="Baixar SVG: Partnership — Contorno">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Partnership — Contorno">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/partnership-preenchido-fundo-vermelho.svg" alt="Partnership — Preenchido — Fundo vermelho" width="315" height="68" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Preenchido</strong><span>Fundo vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/partnership-preenchido-fundo-vermelho.svg" download="partnership-preenchido-fundo-vermelho.svg" aria-label="Baixar SVG: Partnership — Preenchido — Fundo vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Partnership — Preenchido — Fundo vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Selos</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/inimigos/selos-atlas-com-texto.svg" alt="Selos — Atlas — Com texto" width="172" height="245" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Atlas</strong><span>Com texto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-atlas-com-texto.svg" download="selos-atlas-com-texto.svg" aria-label="Baixar SVG: Selos — Atlas — Com texto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — Atlas — Com texto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/inimigos/selos-atlas-simbolo.svg" alt="Selos — Atlas — Símbolo" width="221" height="246" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Atlas</strong><span>Símbolo</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-atlas-simbolo.svg" download="selos-atlas-simbolo.svg" aria-label="Baixar SVG: Selos — Atlas — Símbolo">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — Atlas — Símbolo">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/inimigos/selos-gtm-to-learn-faster.svg" alt="Selos — GTM to Learn Faster" width="178" height="237" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>GTM to Learn Faster</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-gtm-to-learn-faster.svg" download="selos-gtm-to-learn-faster.svg" aria-label="Baixar SVG: Selos — GTM to Learn Faster">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — GTM to Learn Faster">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/inimigos/selos-born-in-rio-grande-do-sul.svg" alt="Selos — Born in Rio Grande do Sul" width="197" height="239" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Born in Rio Grande do Sul</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-born-in-rio-grande-do-sul.svg" download="selos-born-in-rio-grande-do-sul.svg" aria-label="Baixar SVG: Selos — Born in Rio Grande do Sul">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — Born in Rio Grande do Sul">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/inimigos/selos-v4-chip-tech.svg" alt="Selos — V4 Chip Tech" width="174" height="221" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>V4 Chip Tech</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-v4-chip-tech.svg" download="selos-v4-chip-tech.svg" aria-label="Baixar SVG: Selos — V4 Chip Tech">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — V4 Chip Tech">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/inimigos/selos-all-around-the-best-customer.svg" alt="Selos — All Around the Best Customer" width="243" height="246" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>All Around the Best Customer</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-all-around-the-best-customer.svg" download="selos-all-around-the-best-customer.svg" aria-label="Baixar SVG: Selos — All Around the Best Customer">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — All Around the Best Customer">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/inimigos/selos-selo-circular-est-2012.svg" alt="Selos — Selo circular Est. 2012" width="246" height="246" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Selo circular Est. 2012</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-selo-circular-est-2012.svg" download="selos-selo-circular-est-2012.svg" aria-label="Baixar SVG: Selos — Selo circular Est. 2012">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — Selo circular Est. 2012">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/inimigos/selos-v4-ponto-de-fuga.svg" alt="Selos — V4 Ponto de Fuga" width="223" height="239" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>V4 Ponto de Fuga</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-v4-ponto-de-fuga.svg" download="selos-v4-ponto-de-fuga.svg" aria-label="Baixar SVG: Selos — V4 Ponto de Fuga">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — V4 Ponto de Fuga">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/inimigos/selos-v4-ponto-de-fuga-versao-ampla.svg" alt="Selos — V4 Ponto de Fuga — Versão ampla" width="211" height="225" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>V4 Ponto de Fuga</strong><span>Versão ampla</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/selos-v4-ponto-de-fuga-versao-ampla.svg" download="selos-v4-ponto-de-fuga-versao-ampla.svg" aria-label="Baixar SVG: Selos — V4 Ponto de Fuga — Versão ampla">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Selos — V4 Ponto de Fuga — Versão ampla">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Mascote Growphin</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/inimigos/mascote-growphin-com-escudo.svg" alt="Mascote Growphin — Com escudo" width="209" height="229" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com escudo</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/mascote-growphin-com-escudo.svg" download="mascote-growphin-com-escudo.svg" aria-label="Baixar SVG: Mascote Growphin — Com escudo">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mascote Growphin — Com escudo">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/inimigos/mascote-growphin-sozinho.svg" alt="Mascote Growphin — Sozinho" width="245" height="246" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Sozinho</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/mascote-growphin-sozinho.svg" download="mascote-growphin-sozinho.svg" aria-label="Baixar SVG: Mascote Growphin — Sozinho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mascote Growphin — Sozinho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Etiquetas seta e V4</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/etiquetas-seta-e-v4-horizontal-contorno-vermelho.svg" alt="Etiquetas seta e V4 — Horizontal — Contorno vermelho" width="274" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Contorno vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/etiquetas-seta-e-v4-horizontal-contorno-vermelho.svg" download="etiquetas-seta-e-v4-horizontal-contorno-vermelho.svg" aria-label="Baixar SVG: Etiquetas seta e V4 — Horizontal — Contorno vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Etiquetas seta e V4 — Horizontal — Contorno vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/etiquetas-seta-e-v4-horizontal-tom-sobre-tom.svg" alt="Etiquetas seta e V4 — Horizontal — Tom sobre tom" width="275" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Tom sobre tom</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/etiquetas-seta-e-v4-horizontal-tom-sobre-tom.svg" download="etiquetas-seta-e-v4-horizontal-tom-sobre-tom.svg" aria-label="Baixar SVG: Etiquetas seta e V4 — Horizontal — Tom sobre tom">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Etiquetas seta e V4 — Horizontal — Tom sobre tom">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/etiquetas-seta-e-v4-horizontal-fundo-branco.svg" alt="Etiquetas seta e V4 — Horizontal — Fundo branco" width="274" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Fundo branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/etiquetas-seta-e-v4-horizontal-fundo-branco.svg" download="etiquetas-seta-e-v4-horizontal-fundo-branco.svg" aria-label="Baixar SVG: Etiquetas seta e V4 — Horizontal — Fundo branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Etiquetas seta e V4 — Horizontal — Fundo branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/etiquetas-seta-e-v4-horizontal-fundo-vermelho.svg" alt="Etiquetas seta e V4 — Horizontal — Fundo vermelho" width="275" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Fundo vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/etiquetas-seta-e-v4-horizontal-fundo-vermelho.svg" download="etiquetas-seta-e-v4-horizontal-fundo-vermelho.svg" aria-label="Baixar SVG: Etiquetas seta e V4 — Horizontal — Fundo vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Etiquetas seta e V4 — Horizontal — Fundo vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/etiquetas-seta-e-v4-quadrada-contorno-vermelho.svg" alt="Etiquetas seta e V4 — Quadrada — Contorno vermelho" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Quadrada</strong><span>Contorno vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/etiquetas-seta-e-v4-quadrada-contorno-vermelho.svg" download="etiquetas-seta-e-v4-quadrada-contorno-vermelho.svg" aria-label="Baixar SVG: Etiquetas seta e V4 — Quadrada — Contorno vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Etiquetas seta e V4 — Quadrada — Contorno vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/etiquetas-seta-e-v4-quadrada-tom-sobre-tom.svg" alt="Etiquetas seta e V4 — Quadrada — Tom sobre tom" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Quadrada</strong><span>Tom sobre tom</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/etiquetas-seta-e-v4-quadrada-tom-sobre-tom.svg" download="etiquetas-seta-e-v4-quadrada-tom-sobre-tom.svg" aria-label="Baixar SVG: Etiquetas seta e V4 — Quadrada — Tom sobre tom">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Etiquetas seta e V4 — Quadrada — Tom sobre tom">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/inimigos/etiquetas-seta-e-v4-quadrada-fundo-branco.svg" alt="Etiquetas seta e V4 — Quadrada — Fundo branco" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Quadrada</strong><span>Fundo branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/etiquetas-seta-e-v4-quadrada-fundo-branco.svg" download="etiquetas-seta-e-v4-quadrada-fundo-branco.svg" aria-label="Baixar SVG: Etiquetas seta e V4 — Quadrada — Fundo branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Etiquetas seta e V4 — Quadrada — Fundo branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/inimigos/etiquetas-seta-e-v4-quadrada-fundo-vermelho.svg" alt="Etiquetas seta e V4 — Quadrada — Fundo vermelho" width="149" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Quadrada</strong><span>Fundo vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/inimigos/etiquetas-seta-e-v4-quadrada-fundo-vermelho.svg" download="etiquetas-seta-e-v4-quadrada-fundo-vermelho.svg" aria-label="Baixar SVG: Etiquetas seta e V4 — Quadrada — Fundo vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Etiquetas seta e V4 — Quadrada — Fundo vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================ -->
+<!-- CULTURA -->
+<!-- ============================================================ -->
+<section id="cultura" class="lg-cat" tabindex="-1" aria-labelledby="cultura-t">
+<header class="lg-cat__head"><div class="lg-cat__head-inner">
+  <h2 class="lg-cat__title bb-scramble" id="cultura-t">Cultura</h2>
+  <p class="lg-cat__intro">Frases de cultura, a seta e o acervo da cultura antiga.</p>
+</div></header>
+<div class="lg-cat__body">
+<div class="lg-block">
+<h3 class="lg-block__title">Frases e cultura</h3>
+<div class="lg-group">
+<h4 class="lg-group__name">The Greatest or Nothing</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/the-greatest-or-nothing-principal-branco.svg" alt="The Greatest or Nothing — Principal — Branco" width="278" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/the-greatest-or-nothing-principal-branco.svg" download="the-greatest-or-nothing-principal-branco.svg" aria-label="Baixar SVG: The Greatest or Nothing — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: The Greatest or Nothing — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Bigger and Better</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/bigger-and-better-principal-colorido.svg" alt="Bigger and Better — Principal — Colorido" width="279" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/bigger-and-better-principal-colorido.svg" download="bigger-and-better-principal-colorido.svg" aria-label="Baixar SVG: Bigger and Better — Principal — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Bigger and Better — Principal — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/bigger-and-better-assembleia-estrategica-branco.svg" alt="Bigger and Better — Assembleia Estratégica — Branco" width="108" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Assembleia Estratégica</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/bigger-and-better-assembleia-estrategica-branco.svg" download="bigger-and-better-assembleia-estrategica-branco.svg" aria-label="Baixar SVG: Bigger and Better — Assembleia Estratégica — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Bigger and Better — Assembleia Estratégica — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/bigger-and-better-assembleia-estrategica-preto.svg" alt="Bigger and Better — Assembleia Estratégica — Preto" width="108" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Assembleia Estratégica</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/bigger-and-better-assembleia-estrategica-preto.svg" download="bigger-and-better-assembleia-estrategica-preto.svg" aria-label="Baixar SVG: Bigger and Better — Assembleia Estratégica — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Bigger and Better — Assembleia Estratégica — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Looking Ahead</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/looking-ahead-glitch-colorido.svg" alt="Looking Ahead — Glitch — Colorido" width="315" height="124" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Glitch</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/looking-ahead-glitch-colorido.svg" download="looking-ahead-glitch-colorido.svg" aria-label="Baixar SVG: Looking Ahead — Glitch — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Looking Ahead — Glitch — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/looking-ahead-contorno-branco.svg" alt="Looking Ahead — Contorno — Branco" width="293" height="110" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Contorno</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/looking-ahead-contorno-branco.svg" download="looking-ahead-contorno-branco.svg" aria-label="Baixar SVG: Looking Ahead — Contorno — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Looking Ahead — Contorno — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Low CAC &amp; High LTV</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/low-cac-e-high-ltv-com-v4company-com-branco.svg" alt="Low CAC &amp; High LTV — Com V4Company.com — Branco" width="151" height="134" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com V4Company.com</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/low-cac-e-high-ltv-com-v4company-com-branco.svg" download="low-cac-e-high-ltv-com-v4company-com-branco.svg" aria-label="Baixar SVG: Low CAC &amp; High LTV — Com V4Company.com — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Low CAC &amp; High LTV — Com V4Company.com — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">#GOTOIPO</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/gotoipo-principal-branco.svg" alt="#GOTOIPO — Principal — Branco" width="277" height="71" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/gotoipo-principal-branco.svg" download="gotoipo-principal-branco.svg" aria-label="Baixar SVG: #GOTOIPO — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: #GOTOIPO — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">P.I.F.E</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/p-i-f-e-principal-branco.svg" alt="P.I.F.E — Principal — Branco" width="275" height="62" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/p-i-f-e-principal-branco.svg" download="p-i-f-e-principal-branco.svg" aria-label="Baixar SVG: P.I.F.E — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: P.I.F.E — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Growth</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/growth-principal-preto-e-vermelho.svg" alt="Growth — Principal — Preto e vermelho" width="315" height="132" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto e vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/growth-principal-preto-e-vermelho.svg" download="growth-principal-preto-e-vermelho.svg" aria-label="Baixar SVG: Growth — Principal — Preto e vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Growth — Principal — Preto e vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">GTM to Learn Faster</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/gtm-to-learn-faster-principal-preto-e-vermelho.svg" alt="GTM to Learn Faster — Principal — Preto e vermelho" width="315" height="136" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto e vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/gtm-to-learn-faster-principal-preto-e-vermelho.svg" download="gtm-to-learn-faster-principal-preto-e-vermelho.svg" aria-label="Baixar SVG: GTM to Learn Faster — Principal — Preto e vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: GTM to Learn Faster — Principal — Preto e vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Radical Candor</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/radical-candor-principal-preto.svg" alt="Radical Candor — Principal — Preto" width="314" height="122" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/radical-candor-principal-preto.svg" download="radical-candor-principal-preto.svg" aria-label="Baixar SVG: Radical Candor — Principal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Radical Candor — Principal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Ownership</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/ownership-principal-preto.svg" alt="Ownership — Principal — Preto" width="315" height="59" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/ownership-principal-preto.svg" download="ownership-principal-preto.svg" aria-label="Baixar SVG: Ownership — Principal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ownership — Principal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Trust in Science</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/trust-in-science-principal-preto.svg" alt="Trust in Science — Principal — Preto" width="223" height="138" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/trust-in-science-principal-preto.svg" download="trust-in-science-principal-preto.svg" aria-label="Baixar SVG: Trust in Science — Principal — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Trust in Science — Principal — Preto">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">High Standards, Frugal Execution</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/high-standards-frugal-execution-principal.svg" alt="High Standards, Frugal Execution — Principal" width="315" height="85" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/high-standards-frugal-execution-principal.svg" download="high-standards-frugal-execution-principal.svg" aria-label="Baixar SVG: High Standards, Frugal Execution — Principal">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: High Standards, Frugal Execution — Principal">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/high-standards-frugal-execution-principal-preto-e-vermelho.svg" alt="High Standards, Frugal Execution — Principal — Preto e vermelho" width="315" height="85" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Preto e vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/high-standards-frugal-execution-principal-preto-e-vermelho.svg" download="high-standards-frugal-execution-principal-preto-e-vermelho.svg" aria-label="Baixar SVG: High Standards, Frugal Execution — Principal — Preto e vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: High Standards, Frugal Execution — Principal — Preto e vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">C.H.A.M.P.</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/c-h-a-m-p-metas.svg" alt="C.H.A.M.P. — Metas" width="315" height="128" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Metas</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/c-h-a-m-p-metas.svg" download="c-h-a-m-p-metas.svg" aria-label="Baixar SVG: C.H.A.M.P. — Metas">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: C.H.A.M.P. — Metas">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Seta</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/seta-preenchida-vermelho.svg" alt="Seta — Preenchida — Vermelho" width="115" height="115" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Preenchida</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/seta-preenchida-vermelho.svg" download="seta-preenchida-vermelho.svg" aria-label="Baixar SVG: Seta — Preenchida — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Seta — Preenchida — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/seta-preenchida-preto.svg" alt="Seta — Preenchida — Preto" width="115" height="115" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Preenchida</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/seta-preenchida-preto.svg" download="seta-preenchida-preto.svg" aria-label="Baixar SVG: Seta — Preenchida — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Seta — Preenchida — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/seta-contorno-vermelho.svg" alt="Seta — Contorno — Vermelho" width="159" height="159" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Contorno</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/seta-contorno-vermelho.svg" download="seta-contorno-vermelho.svg" aria-label="Baixar SVG: Seta — Contorno — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Seta — Contorno — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/seta-contorno-branco.svg" alt="Seta — Contorno — Branco" width="118" height="118" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Contorno</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/seta-contorno-branco.svg" download="seta-contorno-branco.svg" aria-label="Baixar SVG: Seta — Contorno — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Seta — Contorno — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="lg-block">
+<h3 class="lg-block__title">Cultura antiga</h3>
+<div class="lg-group">
+<h4 class="lg-group__name">Hard Work Beats Talent</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/hard-work-beats-talent-contorno-branco.svg" alt="Hard Work Beats Talent — Contorno — Branco" width="282" height="111" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Contorno</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/hard-work-beats-talent-contorno-branco.svg" download="hard-work-beats-talent-contorno-branco.svg" aria-label="Baixar SVG: Hard Work Beats Talent — Contorno — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Hard Work Beats Talent — Contorno — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/hard-work-beats-talent-principal-branco-e-vermelho.svg" alt="Hard Work Beats Talent — Principal — Branco e vermelho" width="315" height="106" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco e vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/hard-work-beats-talent-principal-branco-e-vermelho.svg" download="hard-work-beats-talent-principal-branco-e-vermelho.svg" aria-label="Baixar SVG: Hard Work Beats Talent — Principal — Branco e vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Hard Work Beats Talent — Principal — Branco e vermelho">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Dream Big, Work Hard</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/dream-big-work-hard-principal.svg" alt="Dream Big, Work Hard — Principal" width="315" height="134" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/dream-big-work-hard-principal.svg" download="dream-big-work-hard-principal.svg" aria-label="Baixar SVG: Dream Big, Work Hard — Principal">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Dream Big, Work Hard — Principal">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Work Smart, Have Fun</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/work-smart-have-fun-principal-branco.svg" alt="Work Smart, Have Fun — Principal — Branco" width="247" height="138" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/work-smart-have-fun-principal-branco.svg" download="work-smart-have-fun-principal-branco.svg" aria-label="Baixar SVG: Work Smart, Have Fun — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Work Smart, Have Fun — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Mudar o mundo</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/mudar-o-mundo-principal-branco.svg" alt="Mudar o mundo — Principal — Branco" width="279" height="29" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/mudar-o-mundo-principal-branco.svg" download="mudar-o-mundo-principal-branco.svg" aria-label="Baixar SVG: Mudar o mundo — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mudar o mundo — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/mudar-o-mundo-com-globo-branco.svg" alt="Mudar o mundo — Com globo — Branco" width="315" height="137" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Com globo</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/mudar-o-mundo-com-globo-branco.svg" download="mudar-o-mundo-com-globo-branco.svg" aria-label="Baixar SVG: Mudar o mundo — Com globo — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mudar o mundo — Com globo — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Conquistar liberdade financeira</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/conquistar-liberdade-financeira-principal-branco.svg" alt="Conquistar liberdade financeira — Principal — Branco" width="214" height="123" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/conquistar-liberdade-financeira-principal-branco.svg" download="conquistar-liberdade-financeira-principal-branco.svg" aria-label="Baixar SVG: Conquistar liberdade financeira — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Conquistar liberdade financeira — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Ser internacional</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/ser-internacional-principal-vermelho.svg" alt="Ser internacional — Principal — Vermelho" width="260" height="48" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/ser-internacional-principal-vermelho.svg" download="ser-internacional-principal-vermelho.svg" aria-label="Baixar SVG: Ser internacional — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ser internacional — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/ser-internacional-principal-branco.svg" alt="Ser internacional — Principal — Branco" width="315" height="59" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/ser-internacional-principal-branco.svg" download="ser-internacional-principal-branco.svg" aria-label="Baixar SVG: Ser internacional — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ser internacional — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Ser reconhecido como o melhor</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/ser-reconhecido-como-o-melhor-principal-vermelho.svg" alt="Ser reconhecido como o melhor — Principal — Vermelho" width="315" height="58" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/ser-reconhecido-como-o-melhor-principal-vermelho.svg" download="ser-reconhecido-como-o-melhor-principal-vermelho.svg" aria-label="Baixar SVG: Ser reconhecido como o melhor — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ser reconhecido como o melhor — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/ser-reconhecido-como-o-melhor-principal-branco.svg" alt="Ser reconhecido como o melhor — Principal — Branco" width="315" height="58" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/ser-reconhecido-como-o-melhor-principal-branco.svg" download="ser-reconhecido-como-o-melhor-principal-branco.svg" aria-label="Baixar SVG: Ser reconhecido como o melhor — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ser reconhecido como o melhor — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Welcome to your own company</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/cultura/welcome-to-your-own-company-principal-vermelho.svg" alt="Welcome to your own company — Principal — Vermelho" width="182" height="136" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Vermelho</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/welcome-to-your-own-company-principal-vermelho.svg" download="welcome-to-your-own-company-principal-vermelho.svg" aria-label="Baixar SVG: Welcome to your own company — Principal — Vermelho">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Welcome to your own company — Principal — Vermelho">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/welcome-to-your-own-company-principal-branco.svg" alt="Welcome to your own company — Principal — Branco" width="200" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/welcome-to-your-own-company-principal-branco.svg" download="welcome-to-your-own-company-principal-branco.svg" aria-label="Baixar SVG: Welcome to your own company — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Welcome to your own company — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/welcome-to-your-own-company-alternativa-branco.svg" alt="Welcome to your own company — Alternativa — Branco" width="181" height="149" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Alternativa</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/welcome-to-your-own-company-alternativa-branco.svg" download="welcome-to-your-own-company-alternativa-branco.svg" aria-label="Baixar SVG: Welcome to your own company — Alternativa — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Welcome to your own company — Alternativa — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Ter sucesso intelectual</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/ter-sucesso-intelectual-principal-branco.svg" alt="Ter sucesso intelectual — Principal — Branco" width="315" height="97" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/ter-sucesso-intelectual-principal-branco.svg" download="ter-sucesso-intelectual-principal-branco.svg" aria-label="Baixar SVG: Ter sucesso intelectual — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ter sucesso intelectual — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Ter uma grande empresa e uma grande marca</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/ter-uma-grande-empresa-e-uma-grande-marca-horizontal-branco.svg" alt="Ter uma grande empresa e uma grande marca — Horizontal — Branco" width="315" height="73" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Horizontal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/ter-uma-grande-empresa-e-uma-grande-marca-horizontal-branco.svg" download="ter-uma-grande-empresa-e-uma-grande-marca-horizontal-branco.svg" aria-label="Baixar SVG: Ter uma grande empresa e uma grande marca — Horizontal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ter uma grande empresa e uma grande marca — Horizontal — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/ter-uma-grande-empresa-e-uma-grande-marca-vertical-branco.svg" alt="Ter uma grande empresa e uma grande marca — Vertical — Branco" width="204" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vertical</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/ter-uma-grande-empresa-e-uma-grande-marca-vertical-branco.svg" download="ter-uma-grande-empresa-e-uma-grande-marca-vertical-branco.svg" aria-label="Baixar SVG: Ter uma grande empresa e uma grande marca — Vertical — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ter uma grande empresa e uma grande marca — Vertical — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h4 class="lg-group__name">Honrando e impulsionando empreendedores</h4>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/cultura/honrando-e-impulsionando-empreendedores-principal-branco.svg" alt="Honrando e impulsionando empreendedores — Principal — Branco" width="315" height="147" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Principal</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/cultura/honrando-e-impulsionando-empreendedores-principal-branco.svg" download="honrando-e-impulsionando-empreendedores-principal-branco.svg" aria-label="Baixar SVG: Honrando e impulsionando empreendedores — Principal — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Honrando e impulsionando empreendedores — Principal — Branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================ -->
+<!-- PARCEIROS / EMBAIXADORES -->
+<!-- ============================================================ -->
+<section id="parceiros" class="lg-cat" tabindex="-1" aria-labelledby="parceiros-t">
+<header class="lg-cat__head"><div class="lg-cat__head-inner">
+  <h2 class="lg-cat__title bb-scramble" id="parceiros-t">Parceiros / Embaixadores</h2>
+  <p class="lg-cat__intro">Marcas parceiras, PPP e embaixadores.</p>
+</div></header>
+<div class="lg-cat__body">
+<div class="lg-block">
+<div class="lg-group">
+<h3 class="lg-group__name">Parceiros</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/dreamers.svg" alt="Dreamers" width="315" height="71" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Dreamers</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/dreamers.svg" download="dreamers.svg" aria-label="Baixar SVG: Dreamers">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Dreamers">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/infomoney.svg" alt="InfoMoney" width="315" height="65" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>InfoMoney</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/infomoney.svg" download="infomoney.svg" aria-label="Baixar SVG: InfoMoney">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: InfoMoney">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/primocast-horizontal.svg" alt="PrimoCast — Horizontal" width="315" height="39" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>PrimoCast</strong><span>Horizontal</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/primocast-horizontal.svg" download="primocast-horizontal.svg" aria-label="Baixar SVG: PrimoCast — Horizontal">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: PrimoCast — Horizontal">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/primocast-vertical.svg" alt="PrimoCast — Vertical" width="315" height="101" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>PrimoCast</strong><span>Vertical</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/primocast-vertical.svg" download="primocast-vertical.svg" aria-label="Baixar SVG: PrimoCast — Vertical">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: PrimoCast — Vertical">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/rock-in-rio.svg" alt="Rock in Rio" width="315" height="82" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Rock in Rio</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/rock-in-rio.svg" download="rock-in-rio.svg" aria-label="Baixar SVG: Rock in Rio">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Rock in Rio">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">PPP</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/grupo-globo.svg" alt="Grupo Globo" width="315" height="40" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Grupo Globo</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/grupo-globo.svg" download="grupo-globo.svg" aria-label="Baixar SVG: Grupo Globo">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Grupo Globo">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/grupo-globo-100-anos.svg" alt="Grupo Globo — 100 anos" width="315" height="40" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Grupo Globo</strong><span>100 anos</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/grupo-globo-100-anos.svg" download="grupo-globo-100-anos.svg" aria-label="Baixar SVG: Grupo Globo — 100 anos">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Grupo Globo — 100 anos">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/byd.svg" alt="BYD" width="315" height="63" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>BYD</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/byd.svg" download="byd.svg" aria-label="Baixar SVG: BYD">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: BYD">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Embaixadores</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/eag-cinza.svg" alt="EAG — Cinza" width="315" height="83" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>EAG</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/eag-cinza.svg" download="eag-cinza.svg" aria-label="Baixar SVG: EAG — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: EAG — Cinza">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/wise-up-branco.svg" alt="Wise Up — Branco" width="334" height="66" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Wise Up</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/wise-up-branco.svg" download="wise-up-branco.svg" aria-label="Baixar SVG: Wise Up — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Wise Up — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/easy-taxi-cinza.svg" alt="Easy Taxi — Cinza" width="248" height="125" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Easy Taxi</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/easy-taxi-cinza.svg" download="easy-taxi-cinza.svg" aria-label="Baixar SVG: Easy Taxi — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Easy Taxi — Cinza">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/exame-cinza.svg" alt="Exame — Cinza" width="315" height="54" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Exame</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/exame-cinza.svg" download="exame-cinza.svg" aria-label="Baixar SVG: Exame — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Exame — Cinza">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/g4-educacao-branco.svg" alt="G4 Educação — Branco" width="261" height="150" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>G4 Educação</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/g4-educacao-branco.svg" download="g4-educacao-branco.svg" aria-label="Baixar SVG: G4 Educação — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: G4 Educação — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/g4-traction-cinza.svg" alt="G4 Traction — Cinza" width="312" height="64" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>G4 Traction</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/g4-traction-cinza.svg" download="g4-traction-cinza.svg" aria-label="Baixar SVG: G4 Traction — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: G4 Traction — Cinza">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/g4-skills-cinza.svg" alt="G4 Skills — Cinza" width="315" height="45" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>G4 Skills</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/g4-skills-cinza.svg" download="g4-skills-cinza.svg" aria-label="Baixar SVG: G4 Skills — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: G4 Skills — Cinza">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/parceiros/joel-jota-preto.svg" alt="Joel Jota — Preto" width="314" height="109" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Joel Jota</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/joel-jota-preto.svg" download="joel-jota-preto.svg" aria-label="Baixar SVG: Joel Jota — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Joel Jota — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/loja-integrada-cinza.svg" alt="Loja Integrada — Cinza" width="315" height="49" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Loja Integrada</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/loja-integrada-cinza.svg" download="loja-integrada-cinza.svg" aria-label="Baixar SVG: Loja Integrada — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Loja Integrada — Cinza">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/singu-cinza.svg" alt="Singu — Cinza" width="314" height="102" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Singu</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/singu-cinza.svg" download="singu-cinza.svg" aria-label="Baixar SVG: Singu — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Singu — Cinza">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/vtex-cinza.svg" alt="VTEX — Cinza" width="309" height="113" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>VTEX</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/vtex-cinza.svg" download="vtex-cinza.svg" aria-label="Baixar SVG: VTEX — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: VTEX — Cinza">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/parceiros/webliv-cinza.svg" alt="Webliv — Cinza" width="315" height="94" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Webliv</strong><span>Cinza</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/parceiros/webliv-cinza.svg" download="webliv-cinza.svg" aria-label="Baixar SVG: Webliv — Cinza">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Webliv — Cinza">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================ -->
+<!-- SELOS -->
+<!-- ============================================================ -->
+<section id="selos" class="lg-cat" tabindex="-1" aria-labelledby="selos-t">
+<header class="lg-cat__head"><div class="lg-cat__head-inner">
+  <h2 class="lg-cat__title bb-scramble" id="selos-t">Selos</h2>
+  <p class="lg-cat__intro">Google, Meta, Microsoft, Tray, Great Place to Work, Exame e Reclame AQUI.</p>
+</div></header>
+<div class="lg-cat__body">
+<div class="lg-block">
+<div class="lg-group">
+<h3 class="lg-group__name">Google</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/selos/google-google-partner.svg" alt="Google — Google Partner" width="315" height="101" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Google Partner</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/google-google-partner.svg" download="google-google-partner.svg" aria-label="Baixar SVG: Google — Google Partner">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Google — Google Partner">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/google-comparison-shopping-partner.svg" alt="Google — Comparison Shopping Partner" width="315" height="81" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Comparison Shopping Partner</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/google-comparison-shopping-partner.svg" download="google-comparison-shopping-partner.svg" aria-label="Baixar SVG: Google — Comparison Shopping Partner">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Google — Comparison Shopping Partner">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Meta</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/selos/meta-business-partner.svg" alt="Meta — Business Partner" width="311" height="123" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Business Partner</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/meta-business-partner.svg" download="meta-business-partner.svg" aria-label="Baixar SVG: Meta — Business Partner">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Meta — Business Partner">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/meta-certified-company.svg" alt="Meta — Certified Company" width="315" height="215" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Certified Company</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/meta-certified-company.svg" download="meta-certified-company.svg" aria-label="Baixar SVG: Meta — Certified Company">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Meta — Certified Company">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Microsoft</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--tall"><img src="assets/logos/selos/microsoft-microsoft-advertising.svg" alt="Microsoft — Microsoft Advertising" width="315" height="100" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Microsoft Advertising</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/microsoft-microsoft-advertising.svg" download="microsoft-microsoft-advertising.svg" aria-label="Baixar SVG: Microsoft — Microsoft Advertising">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Microsoft — Microsoft Advertising">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Tray</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/tray-hexagono.svg" alt="Tray — Hexágono" width="221" height="243" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Hexágono</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/tray-hexagono.svg" download="tray-hexagono.svg" aria-label="Baixar SVG: Tray — Hexágono">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Tray — Hexágono">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Great Place to Work</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/great-place-to-work-2023.svg" alt="Great Place to Work — 2023" width="133" height="226" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>2023</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/great-place-to-work-2023.svg" download="great-place-to-work-2023.svg" aria-label="Baixar SVG: Great Place to Work — 2023">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Great Place to Work — 2023">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/great-place-to-work-20222023.svg" alt="Great Place to Work — 2022–2023" width="133" height="226" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>2022–2023</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/great-place-to-work-20222023.svg" download="great-place-to-work-20222023.svg" aria-label="Baixar SVG: Great Place to Work — 2022–2023">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Great Place to Work — 2022–2023">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/great-place-to-work-20212022.svg" alt="Great Place to Work — 2021–2022" width="133" height="226" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>2021–2022</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/great-place-to-work-20212022.svg" download="great-place-to-work-20212022.svg" aria-label="Baixar SVG: Great Place to Work — 2021–2022">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Great Place to Work — 2021–2022">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/great-place-to-work-preto-e-branco.svg" alt="Great Place to Work — Preto e branco" width="133" height="226" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Preto e branco</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/great-place-to-work-preto-e-branco.svg" download="great-place-to-work-preto-e-branco.svg" aria-label="Baixar SVG: Great Place to Work — Preto e branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Great Place to Work — Preto e branco">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+<div class="lg-group">
+<h3 class="lg-group__name">Outros selos</h3>
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/outros-selos-exame-e-pwc.svg" alt="Outros selos — Exame e PwC" width="226" height="226" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Exame e PwC</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/outros-selos-exame-e-pwc.svg" download="outros-selos-exame-e-pwc.svg" aria-label="Baixar SVG: Outros selos — Exame e PwC">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Outros selos — Exame e PwC">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/outros-selos-reclame-aqui.svg" alt="Outros selos — Reclame AQUI" width="318" height="154" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Reclame AQUI</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/outros-selos-reclame-aqui.svg" download="outros-selos-reclame-aqui.svg" aria-label="Baixar SVG: Outros selos — Reclame AQUI">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Outros selos — Reclame AQUI">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--tall"><img src="assets/logos/selos/outros-selos-45-dias-de-garantia.svg" alt="Outros selos — 45 dias de garantia" width="213" height="213" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>45 dias de garantia</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/selos/outros-selos-45-dias-de-garantia.svg" download="outros-selos-45-dias-de-garantia.svg" aria-label="Baixar SVG: Outros selos — 45 dias de garantia">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Outros selos — 45 dias de garantia">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================ -->
+<!-- STACK -->
+<!-- ============================================================ -->
+<section id="stack" class="lg-cat" tabindex="-1" aria-labelledby="stack-t">
+<header class="lg-cat__head"><div class="lg-cat__head-inner">
+  <h2 class="lg-cat__title bb-scramble" id="stack-t">Stack</h2>
+  <p class="lg-cat__intro">As ferramentas, de ActiveCampaign a Zapier.</p>
+</div></header>
+<div class="lg-cat__body">
+<div class="lg-block">
+<div class="lg-grid">
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/activecampaign-1-linha-branco.svg" alt="ActiveCampaign — 1 linha, branco" width="272" height="30" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>ActiveCampaign</strong><span>1 linha, branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/activecampaign-1-linha-branco.svg" download="activecampaign-1-linha-branco.svg" aria-label="Baixar SVG: ActiveCampaign — 1 linha, branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: ActiveCampaign — 1 linha, branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/activecampaign-2-linhas-branco.svg" alt="ActiveCampaign — 2 linhas, branco" width="273" height="89" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>ActiveCampaign</strong><span>2 linhas, branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/activecampaign-2-linhas-branco.svg" download="activecampaign-2-linhas-branco.svg" aria-label="Baixar SVG: ActiveCampaign — 2 linhas, branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: ActiveCampaign — 2 linhas, branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/stack/activecampaign-azul.svg" alt="ActiveCampaign — Azul" width="272" height="30" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>ActiveCampaign</strong><span>Azul</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/activecampaign-azul.svg" download="activecampaign-azul.svg" aria-label="Baixar SVG: ActiveCampaign — Azul">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: ActiveCampaign — Azul">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/envato-elements.svg" alt="Envato Elements" width="274" height="31" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Envato Elements</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/envato-elements.svg" download="envato-elements.svg" aria-label="Baixar SVG: Envato Elements">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Envato Elements">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/google-drive.svg" alt="Google Drive" width="213" height="122" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Google Drive</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/google-drive.svg" download="google-drive.svg" aria-label="Baixar SVG: Google Drive">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Google Drive">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/google-my-business.svg" alt="Google My Business" width="272" height="112" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Google My Business</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/google-my-business.svg" download="google-my-business.svg" aria-label="Baixar SVG: Google My Business">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Google My Business">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/google-workspace-branco.svg" alt="Google Workspace — Branco" width="274" height="37" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Google Workspace</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/google-workspace-branco.svg" download="google-workspace-branco.svg" aria-label="Baixar SVG: Google Workspace — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Google Workspace — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/stack/google-workspace-colorido.svg" alt="Google Workspace — Colorido" width="274" height="37" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Google Workspace</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/google-workspace-colorido.svg" download="google-workspace-colorido.svg" aria-label="Baixar SVG: Google Workspace — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Google Workspace — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/hubspot.svg" alt="HubSpot" width="264" height="77" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>HubSpot</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/hubspot.svg" download="hubspot.svg" aria-label="Baixar SVG: HubSpot">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: HubSpot">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/insider-branco.svg" alt="Insider — Branco" width="203" height="93" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Insider</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/insider-branco.svg" download="insider-branco.svg" aria-label="Baixar SVG: Insider — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Insider — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/stack/insider-colorido.svg" alt="Insider — Colorido" width="203" height="93" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Insider</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/insider-colorido.svg" download="insider-colorido.svg" aria-label="Baixar SVG: Insider — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Insider — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/kommo-branco.svg" alt="Kommo — Branco" width="258" height="56" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Kommo</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/kommo-branco.svg" download="kommo-branco.svg" aria-label="Baixar SVG: Kommo — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Kommo — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/stack/kommo-preto.svg" alt="Kommo — Preto" width="258" height="56" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Kommo</strong><span>Preto</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/kommo-preto.svg" download="kommo-preto.svg" aria-label="Baixar SVG: Kommo — Preto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Kommo — Preto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/pipefy.svg" alt="Pipefy" width="274" height="95" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Pipefy</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/pipefy.svg" download="pipefy.svg" aria-label="Baixar SVG: Pipefy">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Pipefy">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/power-bi.svg" alt="Power BI" width="274" height="66" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Power BI</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/power-bi.svg" download="power-bi.svg" aria-label="Baixar SVG: Power BI">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Power BI">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/salesforce.svg" alt="Salesforce" width="173" height="121" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Salesforce</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/salesforce.svg" download="salesforce.svg" aria-label="Baixar SVG: Salesforce">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Salesforce">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/sap.svg" alt="SAP" width="245" height="122" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>SAP</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/sap.svg" download="sap.svg" aria-label="Baixar SVG: SAP">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: SAP">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/trakto.svg" alt="Trakto" width="274" height="68" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Trakto</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/trakto.svg" download="trakto.svg" aria-label="Baixar SVG: Trakto">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Trakto">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/tray-branco.svg" alt="Tray — Branco" width="271" height="122" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Tray</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/tray-branco.svg" download="tray-branco.svg" aria-label="Baixar SVG: Tray — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Tray — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/tray-colorido.svg" alt="Tray — Colorido" width="271" height="122" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Tray</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/tray-colorido.svg" download="tray-colorido.svg" aria-label="Baixar SVG: Tray — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Tray — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/unbounce.svg" alt="Unbounce" width="274" height="66" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Unbounce</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/unbounce.svg" download="unbounce.svg" aria-label="Baixar SVG: Unbounce">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Unbounce">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/vindi-branco.svg" alt="Vindi — Branco" width="274" height="93" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vindi</strong><span>Branco</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/vindi-branco.svg" download="vindi-branco.svg" aria-label="Baixar SVG: Vindi — Branco">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Vindi — Branco">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light"><img src="assets/logos/stack/vindi-colorido.svg" alt="Vindi — Colorido" width="274" height="93" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Vindi</strong><span>Colorido</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/vindi-colorido.svg" download="vindi-colorido.svg" aria-label="Baixar SVG: Vindi — Colorido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Vindi — Colorido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile"><img src="assets/logos/stack/zapier.svg" alt="Zapier" width="265" height="122" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Zapier</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/stack/zapier.svg" download="zapier.svg" aria-label="Baixar SVG: Zapier">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Zapier">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================ -->
+<!-- PATTERNS -->
+<!-- ============================================================ -->
+<section id="patterns" class="lg-cat" tabindex="-1" aria-labelledby="patterns-t">
+<header class="lg-cat__head"><div class="lg-cat__head-inner">
+  <h2 class="lg-cat__title bb-scramble" id="patterns-t">Patterns</h2>
+  <p class="lg-cat__intro">Ruptura, Maratona, Propulsão, Átomo, Matemarketing e outras estampas.</p>
+</div></header>
+<div class="lg-cat__body">
+<div class="lg-block">
+<div class="lg-grid lg-grid--patterns">
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/ruptura.svg" alt="Ruptura" width="706" height="742" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Ruptura</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/ruptura.svg" download="ruptura.svg" aria-label="Baixar SVG: Ruptura">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ruptura">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/ruptura-variacao.svg" alt="Ruptura — Variação" width="706" height="742" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Ruptura</strong><span>Variação</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/ruptura-variacao.svg" download="ruptura-variacao.svg" aria-label="Baixar SVG: Ruptura — Variação">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Ruptura — Variação">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/maratona.svg" alt="Maratona" width="706" height="742" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Maratona</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/maratona.svg" download="maratona.svg" aria-label="Baixar SVG: Maratona">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Maratona">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/propulsao.svg" alt="Propulsão" width="706" height="742" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Propulsão</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/propulsao.svg" download="propulsao.svg" aria-label="Baixar SVG: Propulsão">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Propulsão">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/propulsao-contorno.svg" alt="Propulsão — Contorno" width="706" height="742" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Propulsão</strong><span>Contorno</span></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/propulsao-contorno.svg" download="propulsao-contorno.svg" aria-label="Baixar SVG: Propulsão — Contorno">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Propulsão — Contorno">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/seta-e-v4.svg" alt="Seta e V4" width="609" height="742" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Seta e V4</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/seta-e-v4.svg" download="seta-e-v4.svg" aria-label="Baixar SVG: Seta e V4">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Seta e V4">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/atomo.svg" alt="Átomo" width="703" height="742" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Átomo</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/atomo.svg" download="atomo.svg" aria-label="Baixar SVG: Átomo">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Átomo">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/mkt-distorcido.svg" alt="Mkt distorcido" width="524" height="742" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Mkt distorcido</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/mkt-distorcido.svg" download="mkt-distorcido.svg" aria-label="Baixar SVG: Mkt distorcido">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Mkt distorcido">PNG</button></div></figcaption>
+</figure>
+<figure class="lg-card">
+  <div class="lg-card__tile lg-card__tile--light lg-card__tile--square"><img src="assets/logos/patterns/matemarketing.svg" alt="Matemarketing" width="663" height="684" loading="lazy" decoding="async"/></div>
+  <figcaption><p class="lg-card__label"><strong>Matemarketing</strong></p>
+  <div class="lg-card__dl"><a class="lg-dl" href="assets/logos/patterns/matemarketing.svg" download="matemarketing.svg" aria-label="Baixar SVG: Matemarketing">SVG</a><button class="lg-dl" type="button" data-png aria-label="Baixar PNG: Matemarketing">PNG</button></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="lg-footer">
+  <div class="lg-footer__inner">
+    <img class="lg-footer__logo" src="assets/LogoV4Branca.svg" alt="V4 Company" loading="lazy"/>
+    <div class="lg-footer__social">
+      <a href="https://www.instagram.com/v4company/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/company/v4company/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="lg-footer__links">
+      <h2>Manual de Logos</h2>
+      <a href="../BrandBook%20V4/index.html">V4 Brand Guidelines</a>
+      <a href="#topo">Voltar ao topo</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lg-toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // ── Nav: vidro ao rolar + menu mobile ──
+  var nav=document.querySelector('.ds-nav'), toggle=nav.querySelector('.ds-nav__toggle');
+  function onScroll(){ nav.classList.toggle('is-scrolled', window.scrollY>60); }
+  function setOpen(open){ nav.classList.toggle('is-open',open); toggle.setAttribute('aria-expanded',String(open)); toggle.setAttribute('aria-label',open?'Fechar menu de seções':'Abrir menu de seções'); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  toggle.addEventListener('click',function(){ setOpen(!nav.classList.contains('is-open')); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&nav.classList.contains('is-open')){ setOpen(false); toggle.focus(); } });
+
+  // ── Nav: destaca a categoria visível ──
+  var links=Array.from(nav.querySelectorAll('a')), wide=window.matchMedia('(min-width:782px)');
+  links.forEach(function(a){ a.addEventListener('click',function(){ setOpen(false); }); });
+  var spy=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      var a=links.find(function(l){ return l.hash==='#'+en.target.id; });
+      if(!en.isIntersecting){ a.removeAttribute('aria-current'); return; }
+      a.setAttribute('aria-current','true');
+      if(wide.matches) nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});
+    });
+  },{rootMargin:'-50% 0px -50% 0px'});
+  document.querySelectorAll('.lg-cat').forEach(function(s){ spy.observe(s); });
+
+  // ── Download em PNG (gerado a partir do SVG, 2400px no maior lado) ──
+  var toast=document.querySelector('.lg-toast'), timer;
+  function say(msg){ toast.textContent=msg; toast.classList.add('is-visible'); clearTimeout(timer); timer=setTimeout(function(){ toast.classList.remove('is-visible'); },3600); }
+  function save(href,name){ var a=document.createElement('a'); a.href=href; a.download=name; document.body.appendChild(a); a.click(); a.remove(); }
+  async function toPng(src){
+    var img=new Image(); img.src=src; await img.decode();
+    var k=2400/Math.max(img.naturalWidth,img.naturalHeight), c=document.createElement('canvas');
+    c.width=Math.round(img.naturalWidth*k); c.height=Math.round(img.naturalHeight*k);
+    c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+    return new Promise(function(ok,fail){ c.toBlob(function(b){ b?ok(b):fail(new Error('toBlob')); },'image/png'); });
+  }
+  document.addEventListener('click',async function(e){
+    var btn=e.target.closest('[data-png]'); if(!btn) return;
+    var svg=btn.previousElementSibling, name=svg.getAttribute('download');
+    btn.setAttribute('aria-busy','true');
+    try{
+      var url=URL.createObjectURL(await toPng(svg.href));
+      save(url,name.replace(/\.svg$/,'.png')); setTimeout(function(){ URL.revokeObjectURL(url); },2000);
+      say('PNG baixado com fundo transparente');
+    }catch(err){
+      say(location.protocol==='file:'?'O PNG só funciona com a página publicada. Use o SVG por enquanto.':'Não deu para gerar o PNG. Baixe o SVG.');
+    }
+    btn.removeAttribute('aria-busy');
+  });
+
+  // ── Scramble de letras nos títulos ──
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var pool='!<>-_/[]{}=+*^?#$%ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+  function rnd(){ return pool[Math.floor(Math.random()*pool.length)]; }
+  function scramble(el){
+    var text=el.textContent, letters=[]; el.setAttribute('aria-label',text); el.textContent='';
+    text.split(' ').forEach(function(word,w){
+      if(w) el.appendChild(document.createTextNode(' '));
+      var box=document.createElement('span'); box.style.cssText='display:inline-block;white-space:nowrap'; box.setAttribute('aria-hidden','true');
+      Array.from(word).forEach(function(ch){ var s=document.createElement('span'); s.className='bb-scramble-char'; s.textContent=rnd(); box.appendChild(s); letters.push({s:s,ch:ch}); });
+      el.appendChild(box);
+    });
+    var step=letters.length>18?Math.max(30,1100/letters.length):70, t0=performance.now(), last=0;
+    requestAnimationFrame(function tick(now){
+      var t=now-t0, swap=now-last>45, pending=false; if(swap) last=now;
+      letters.forEach(function(L,i){
+        if(L.done) return;
+        if(t>=120+i*step+480){ L.s.textContent=L.ch; L.s.classList.add('bb-scramble-char--locked'); L.done=true; }
+        else { pending=true; if(swap) L.s.textContent=rnd(); }
+      });
+      if(pending) requestAnimationFrame(tick); else el.textContent=text;
+    });
+  }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ io.unobserve(en.target); scramble(en.target); } }); },{threshold:.25});
+  document.querySelectorAll('.bb-scramble').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
